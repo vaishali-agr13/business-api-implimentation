@@ -1,0 +1,19 @@
+$kind: http-request
+name: http://127.0.0.1:8000/api/products/1
+url: http://127.0.0.1:8000/api/products/1
+method: PUT
+headers:
+  Authorization: Bearer
+    eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2xvZ2luIiwiaWF0IjoxNzcyNzg5Mjg5LCJleHAiOjE3NzI3OTI4ODksIm5iZiI6MTc3Mjc4OTI4OSwianRpIjoieFdENnNCN2ZlTEtNbEpBeCIsInN1YiI6IjEiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3In0.y6Leo13EWa5AZjqUnZoPuX6MQqD66ZEZY2b8ajgKPkc
+body:
+  type: json
+  content: "{\r
+
+    \"name\":\"Laptop Updated\",\r
+
+    \"description\":\"Dell i7 Laptop updated\",\r
+
+    \"price\":50000\r
+
+    }"
+order: 4501882176125952

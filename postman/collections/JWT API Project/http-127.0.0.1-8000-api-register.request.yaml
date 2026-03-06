@@ -1,0 +1,16 @@
+$kind: http-request
+name: http://127.0.0.1:8000/api/register
+url: http://127.0.0.1:8000/api/register
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \"name\":\"vaishali\",\r
+
+    \"email\":\"test@test.com\",\r
+
+    \"password\":\"123456\"\r
+
+    }"
+order: 4496419409378283
